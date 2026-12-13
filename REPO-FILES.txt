@@ -1,0 +1,14 @@
+/CMakeLists.txt
+/README.md
+/.gitignore
+/.github/workflows/build-windows.yml
+/.devcontainer/devcontainer.json
+/resources/style.qss
+/src/main.cpp
+/src/MainWindow.h
+/src/MainWindow.cpp
+/src/SearchClient.h
+/src/SearchClient.cpp
+/src/Store.h
+/src/Store.cpp
+/src/Icons.h
